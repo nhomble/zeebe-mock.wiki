@@ -6,7 +6,7 @@ While each response style has some different arguments, all responses are contro
 |Throw Error|https://github.com/nhomble/zeebe-mock/blob/main/zeebe-mock/src/main/java/io/nhomble/zeebemock/ErrorResponse.java|
 |Failure|https://github.com/nhomble/zeebe-mock/blob/main/zeebe-mock/src/main/java/io/nhomble/zeebemock/FailureResponse.java|
 
-## Example stub mapping: COMPLETE
+## Example stub mapping: Complete
 
 ```json
 {
